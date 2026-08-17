@@ -1,0 +1,104 @@
+:root {
+  /* Brand palette — Bangladesh inspired */
+  --primary: #0c6b3f;
+  --primary-dark: #084d2e;
+  --primary-deep: #0a2e20;
+  --primary-soft: #e6f2ec;
+  --accent: #e11d48;
+  --accent-dark: #be123c;
+  --accent-soft: #fdecef;
+
+  /* Neutrals */
+  --background: #faf9f5;
+  --surface: #ffffff;
+  --surface-alt: #f3f1ea;
+  --sand: #f7f3ea;
+  --text: #16261f;
+  --text-soft: #33463d;
+  --muted: #6a7a72;
+  --border: #e7e3d8;
+  --border-strong: #d5cfbe;
+
+  /* Status */
+  --success: #15803d;
+  --warning: #b45309;
+  --danger: #dc2626;
+  --info: #0369a1;
+  --success-soft: #e8f7ee;
+  --warning-soft: #fdf3e3;
+  --danger-soft: #fdecec;
+  --info-soft: #e8f2fa;
+
+  /* Radii */
+  --radius-sm: 8px;
+  --radius: 12px;
+  --radius-lg: 18px;
+  --radius-xl: 24px;
+  --radius-full: 999px;
+
+  /* Shadows */
+  --shadow-sm: 0 1px 3px rgba(16, 38, 30, 0.08);
+  --shadow: 0 6px 20px rgba(16, 38, 30, 0.08);
+  --shadow-lg: 0 16px 40px rgba(16, 38, 30, 0.14);
+  --shadow-accent: 0 10px 26px rgba(220, 38, 38, 0.18);
+
+  /* Typography */
+  --font-sans: 'Inter', 'Noto Sans Bengali', system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+  --font-bengali: 'Noto Sans Bengali', 'Inter', system-ui, sans-serif;
+  --fs-xs: 0.75rem;
+  --fs-sm: 0.875rem;
+  --fs-base: 1rem;
+  --fs-md: 1.125rem;
+  --fs-lg: 1.375rem;
+  --fs-xl: 1.75rem;
+  --fs-2xl: 2.25rem;
+  --fs-3xl: 3rem;
+  --fs-hero: clamp(2.4rem, 6vw, 4.2rem);
+
+  --tracking-tight: -0.02em;
+  --line-tight: 1.15;
+  --line: 1.6;
+
+  /* Spacing scale */
+  --space-1: 0.25rem;
+  --space-2: 0.5rem;
+  --space-3: 0.75rem;
+  --space-4: 1rem;
+  --space-5: 1.5rem;
+  --space-6: 2rem;
+  --space-7: 3rem;
+  --space-8: 4rem;
+  --space-9: 6rem;
+
+  /* Layout */
+  --container: 1200px;
+  --container-narrow: 860px;
+  --header-h: 72px;
+  --gutter: clamp(1rem, 3vw, 2rem);
+
+  /* Focus */
+  --focus-ring: 0 0 0 3px rgba(12, 107, 63, 0.35);
+
+  --ease: cubic-bezier(0.22, 1, 0.36, 1);
+  --speed: 0.22s;
+
+  /* Z-index */
+  --z-dropdown: 60;
+  --z-sticky: 100;
+  --z-modal: 200;
+  --z-toast: 300;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  :root {
+    --ease: linear;
+    --speed: 0s;
+  }
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}

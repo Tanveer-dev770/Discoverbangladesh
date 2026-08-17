@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta http-equiv="refresh" content="0; url=./" />
+    <title>Redirecting...</title>
+    <script>
+      // GitHub Pages SPA fallback:
+      // Any deep link (e.g. /places/sundarbans) that the static host cannot resolve
+      // returns this file. We stash the requested path and bounce to the app shell,
+      // which restores the route through the history API.
+      (function () {
+        var base = './';
+        var route = window.location.pathname + window.location.search;
+        if (route && route !== '/' && route !== '/index.html') {
+          try {
+            sessionStorage.setItem('bdw:redirect', route);
+          } catch (e) {}
+        }
+        window.location.replace(base);
+      })();
+    </script>
+  </head>
+  <body>
+    Redirecting to Discover Bangladesh...
+  </body>
+</html>

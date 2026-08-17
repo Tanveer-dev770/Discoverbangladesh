@@ -1,0 +1,32 @@
+{
+  "name": "bangladesh-watch",
+  "version": "1.0.0",
+  "description": "Discover Bangladesh — a modern travel discovery platform for the beautiful country of Bangladesh.",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "seed": "node supabase/seed/seed.js"
+  },
+  "keywords": [
+    "bangladesh",
+    "travel",
+    "tourism",
+    "supabase"
+  ],
+  "license": "MIT",
+  "dependencies": {
+    "@supabase/supabase-js": "^2.45.4",
+    "chart.js": "^4.4.4",
+    "dompurify": "^3.1.6",
+    "leaflet": "^1.9.4",
+    "lucide": "^0.469.0"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.62.1",
+    "dotenv": "^16.4.5",
+    "vite": "^5.4.8"
+  }
+}
